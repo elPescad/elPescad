@@ -26,12 +26,11 @@ Currently working at the intersection of systems programming, networking, and ha
 - ⚡ Building a **Low-Latency Quantitative AI Engine** in C++/LibTorch & PyTorch to run sub-millisecond signal inference over zero-copy memory arenas
 - 🚀 Scaling a **High-Concurrency Rust Telemetry Broker & Polars Analytics Engine** sustaining 27.5k+ active TCP streams with C-speed log vectorization
 - 🌐 Engineering a **Dual-Platform Asynchronous HTTPS C10k Server** in C++ using POSIX/Winsock2 raw socket APIs and OpenSSL TLS termination
-- 🔍 Developing an **eBPF Async Runtime Profiler** to trace kernel-level task scheduling, thread locks, and latency bottlenecks
 ---
 
 ### 📚 Currently Learning
 
-- 🐧 **Kernel & OS Programming** – Linux kernel internals, eBPF tracing, and low-level system call interfaces
+- 🐧 **Kernel & OS Programming** – Linux kernel internals and low-level system call interfaces
 - ☁️ **Infrastructure & Networking** – Deepening knowledge in cloud architecture, TCP/IP stack internals, and distributed telemetry
 - ⚡ **Async Runtime Mechanics** – Investigating thread pool scheduling, memory barriers, and lock-free data structures
 ---
