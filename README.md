@@ -7,9 +7,9 @@
 
 **New Jersey Institute of Technology (NJIT) '28**
 
-I engineer low-latency AI runtimes, high-concurrency network servers, and vectorized data engines—with a deep focus on zero-copy memory management, hardware execution, and low-level protocol design.
+Systems engineer obsessing over cache lines and nanosecond latency. Compilers, OS, telemetry pipelines, HFT engines and anything to do with speed or effeciency.
 
-Currently working at the intersection of systems programming, AI infrastructure, and kernel observability (eBPF). Building software that manages volatile network I/O, eliminates Python GIL bottlenecks in native C++ execution, and streams production-scale telemetry.
+Currently working at the intersection of systems programming, networking, and hardware. Building software that manages volatile network I/O, eliminates Python GIL bottlenecks in native C++ execution, and streams production-scale telemetry.
 
 ---
 
